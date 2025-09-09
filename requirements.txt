@@ -1,0 +1,9 @@
+selenium
+pandas
+numpy
+matplotlib
+requests
+beautifulsoup4
+lxml
+sqlite-utils
+python-dotenv

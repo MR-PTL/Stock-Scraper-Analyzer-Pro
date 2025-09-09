@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
+data/*.db
+data/*.sqlite*
+data/*.csv
+data/*.txt
